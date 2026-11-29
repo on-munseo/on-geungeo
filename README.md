@@ -8,6 +8,8 @@
 
 `https://onmunseo.kr/mcp/law`
 
+On 문서 묶음의 한 갈래입니다 · 별과 새 소식은 [본 저장소](https://github.com/on-munseo/on-munseo.github.io)에 모읍니다
+
 </div>
 
 AI 가 법령을 말할 때 기억에 기대지 않고 원문을 확인하게 하는 도구입니다. 두 층으로 되어 있습니다.
