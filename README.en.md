@@ -8,6 +8,8 @@ A remote MCP server that returns Korean statutes verbatim from a copy of the off
 
 `https://onmunseo.kr/mcp/law`
 
+Part of On Document · stars and release news live in the [main repository](https://github.com/on-munseo/on-munseo.github.io)
+
 </div>
 
 A tool that lets an AI check the actual text of Korean law instead of relying on memory. It has two layers.
